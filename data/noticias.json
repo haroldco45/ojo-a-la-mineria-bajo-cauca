@@ -1,6 +1,21 @@
 {
- "actualizado": "2026-11-30T02:12:31.918Z",
+ "actualizado": "2026-11-30T12:19:55.777Z",
  "items": [
+  {
+   "titulo": "Hallan sin vida al minero que pasó 43 horas atrapado en un socavón de Antioquia",
+   "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQbkNKRjBoOWhGV2g2ZjJfa2ZIR3FYdE5WWDYwTmdWbnluZGFIRFJiODRyWlFyWWo5ZFAwd2lodjRHN0xkWTdFejFVUGV2bkNveTJteElQMExZaE5mZzNXam5iOTRnNWQwUDVMQVFORVBWaXJleFdISHV6ZHpqNXU3NUZmT3FmakhLVE9LN3FIc05aelNObF83VGpJLXBuS2ZsQ2lPNTNvYmFwZFlvN3BmMDFQTGY3TUtQckVCMl9TLVp3UQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Eje21",
+   "fecha": "2026-11-30T03:12:35.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Ejército intervino unidad minera que financiaba al Clan del Golfo en Antioquia",
+   "url": "https://caracol.com.co/2026/11/30/ejercito-intervino-unidad-minera-que-financiaba-al-clan-del-golfo-en-antioquia/",
+   "fuente": "Caracol Radio",
+   "fecha": "2026-11-29T22:49:00.000Z",
+   "imagen": "https://caracol.com.co/resizer/v2/RMGYYVZGXZA5JEOK5WOOD6NL74.jpeg?auth=3685a2fbea02c32a6fa0c55af7e6bac55fe80b2af83c1291fd425abbfb045ac5&quality=70&width=1200&height=675&smart=true"
+  },
   {
    "titulo": "Tragedia minera en Remedios, Antioquia: tres trabajadores salieron con vida y uno murió sepultado",
    "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOUUs5aXNyLWhaeWpRR2hYQkZTcEpQdDNOekZ0Vks4cW1pUVluelVGNFlEcU9CZkhMUGM3U0hFZXJHU0VUVlhZQ3dQekpHS3FSbEJ0OUJsZWc0R3JTTGxnLTJENVg5REh5RUpTbmNrVVNlVmNQc0UwRDYtd0NJV281aVVWMjlxV3VhSGg2RWFoZzNMbEs0dkJKSy13VVZnVnVMdW1fQjdmQjVEbDFhbldz0gGvAUFVX3lxTE5vNnFTNmVEc2tTWVZCT2dNYW96ZEp4eU1lZ0NERlMzNUdLbjJYbWVOdVBzb212WWg1Z2M0aEJ1OWZNSnd1TDlnVHc2ck4zYktSdHJZYW5zd2tPcks5ZUsyQjBrTHh3MHpsMU56QmJOTGVMNWZzbnNnRGFNendINnJpZHJ1N3hVMkxVelpGSWhHazdnM3FlY1BPbDZYQjFBbS1NcHVlc1Y2djZIdGdKcUE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -66,11 +81,32 @@
    "_intentado": true
   },
   {
+   "titulo": "Hallaron muerto a minero que seguía atrapado en mina de Remedios tras derrumbe",
+   "url": "https://www.elespectador.com/colombia/medellin/hallaron-muerto-a-minero-que-seguia-atrapado-en-mina-de-remedios-tras-derrumbe/",
+   "fuente": "El Espectador",
+   "fecha": "2026-11-29T12:41:00.000Z",
+   "imagen": "https://www.elespectador.com/wp-content/uploads/elespectador/ZRGQ5EGVYZFZRNYIAFXSDY66QY.jpeg?quality=60&w=1024&resize=1200,630"
+  },
+  {
    "titulo": "Hallaron sin vida a minero que quedó atrapado en una mina de oro en Antioquia",
    "url": "https://www.vanguardia.com/colombia/2026/11/29/hallaron-sin-vida-a-minero-que-quedo-atrapado-en-una-mina-de-oro-en-antioquia/",
    "fuente": "Vanguardia",
    "fecha": "2026-11-29T12:21:00.000Z",
    "imagen": "https://www.vanguardia.com/resizer/v2/BGGGFECYRNH3DMICC4C4ZXTB4E.jpg?auth=254db4cb81426dafd9ee5c33bfd2e7109733484cdb651434d647419748626e11&smart=true&width=1200&height=630&quality=70"
+  },
+  {
+   "titulo": "Hallan sin vida a minero que pasó 43 horas atrapado en un socavón en Antioquia",
+   "url": "https://zonacero.com/judiciales/hallan-sin-vida-minero-que-paso-43-horas-atrapado-en-un-socavon-en-antioquia",
+   "fuente": "Zona Cero",
+   "fecha": "2026-11-29T12:21:00.000Z",
+   "imagen": "http://zonacero.com/sites/default/files/styles/1280_x_530_noticia_interna/public/2026-11/mina_2.jpg?h=75a0ca00&itok=aRNpyFOX"
+  },
+  {
+   "titulo": "Hallaron sin vida a Ronald, el cuarto minero atrapado en socavón de Remedios",
+   "url": "https://qhubomedellin.com/actualidad/local/ronald-munoz-minero-hallado-muerto-en-mina-de-remedios-ND44213178",
+   "fuente": "Qhubo Medellín",
+   "fecha": "2026-11-29T11:45:00.000Z",
+   "imagen": "https://qhubomedellin.com/binrepository/2024x750/242c0/1500d750/none/2697032980/LINU/asi-paso-utilidad-2_52256530_20261129163723.jpg"
   },
   {
    "titulo": "Tragedia en Antioquia: tras 43 horas de búsqueda, hallan sin vida al cuarto minero atrapado en un socavón de Remedios",
