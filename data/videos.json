@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-06T08:50:30.362Z",
+ "actualizado": "2026-12-06T17:50:38.044Z",
  "items": [
   {
    "publicado": "2026-12-05T01:46:58.629Z",
@@ -18,6 +18,24 @@
    "hace": "hace 1 día",
    "duracion": "2:52",
    "visto": "2026-12-05T18:58:19.851Z"
+  },
+  {
+   "publicado": "2026-12-04T17:50:21.537Z",
+   "id": "fiinb5QhU80",
+   "titulo": "Destruyen tres excavadoras utilizadas para minería ilegal en Chaparral, Tolima",
+   "canal": "Centauro Televisión",
+   "hace": "hace 2 días",
+   "duracion": "1:21",
+   "visto": "2026-12-06T17:50:23.957Z"
+  },
+  {
+   "publicado": "2026-12-01T17:50:21.537Z",
+   "id": "sNStEORauJA",
+   "titulo": "🇨🇴 CAUCASIA, ANTIOQUIA 🇨🇴 ¿Cómo se vive en esta ciudad? | Recorrido por sus calles en 4K 🚗",
+   "canal": "ViajaCo",
+   "hace": "hace 5 días",
+   "duracion": "31:52",
+   "visto": "2026-12-06T17:50:23.957Z"
   },
   {
    "publicado": "2026-11-30T12:19:56.030Z",
@@ -252,24 +270,6 @@
    "hace": "hace 1 m",
    "duracion": "1:22",
    "visto": "2026-11-25T12:11:32.082Z"
-  },
-  {
-   "publicado": "2026-10-26T12:11:31.297Z",
-   "id": "ALCDmdAofDI",
-   "titulo": "Minería ilegal en el Bajo Cauca continúa atentando contra el medio ambiente",
-   "canal": "Noticias Telemedellín",
-   "hace": "hace 1 m",
-   "duracion": "1:21",
-   "visto": "2026-11-25T12:11:32.734Z"
-  },
-  {
-   "publicado": "2026-10-26T12:11:31.297Z",
-   "id": "8ttg7XMmAa8",
-   "titulo": "El Bagre: destruyen maquinaria de minería ilegal en operativo contra el Clan | #MiAntioquiaNoticias",
-   "canal": "Mi Antioquia",
-   "hace": "hace 1 m",
-   "duracion": "1:06",
-   "visto": "2026-11-25T12:11:33.309Z"
   }
  ]
 }
