@@ -1,6 +1,15 @@
 {
- "actualizado": "2026-12-17T19:20:20.484Z",
+ "actualizado": "2026-12-17T23:04:34.558Z",
  "items": [
+  {
+   "publicado": "2026-12-16T23:04:18.462Z",
+   "id": "yN68A7hXUwQ",
+   "titulo": "Rendición de cuentas de la Agencia Nacional de Minería 2026",
+   "canal": "Agencia Nacional de Minería",
+   "hace": "Transmitido hace 1 día",
+   "duracion": "1:54:55",
+   "visto": "2026-12-17T23:04:19.277Z"
+  },
   {
    "publicado": "2026-12-15T08:01:33.982Z",
    "id": "Ffcj3lCgB6I",
@@ -63,6 +72,15 @@
    "hace": "hace 1 día",
    "duracion": "0:14",
    "visto": "2026-12-14T23:31:16.075Z"
+  },
+  {
+   "publicado": "2026-12-13T23:04:18.462Z",
+   "id": "9TdOrGdXK_E",
+   "titulo": "La relación entre el sector minero y el desarrollo de tecnología: 13 de diciembre de 2026 - Blu 4.0",
+   "canal": "Blu Radio",
+   "hace": "hace 4 días",
+   "duracion": "1:47:55",
+   "visto": "2026-12-17T23:04:19.277Z"
   },
   {
    "publicado": "2026-12-10T23:31:08.408Z",
@@ -252,24 +270,6 @@
    "hace": "hace 1 m",
    "duracion": "0:55",
    "visto": "2026-12-16T08:01:43.050Z"
-  },
-  {
-   "publicado": "2026-11-15T17:02:51.737Z",
-   "id": "Whc1fv0xyLU",
-   "titulo": "Operativos en contra de la minería ilegal en Bajo Cauca: ocho personas fueron capturadas",
-   "canal": "Noticias Telemedellín",
-   "hace": "hace 1 m",
-   "duracion": "1:18",
-   "visto": "2026-12-15T17:02:53.008Z"
-  },
-  {
-   "publicado": "2026-11-15T17:02:51.737Z",
-   "id": "ALCDmdAofDI",
-   "titulo": "Minería ilegal en el Bajo Cauca continúa atentando contra el medio ambiente",
-   "canal": "Noticias Telemedellín",
-   "hace": "hace 1 m",
-   "duracion": "1:21",
-   "visto": "2026-12-15T17:02:53.008Z"
   }
  ]
 }
