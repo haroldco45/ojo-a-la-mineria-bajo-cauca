@@ -1,6 +1,14 @@
 {
- "actualizado": "2026-12-23T07:50:33.661Z",
+ "actualizado": "2026-12-23T15:48:25.478Z",
  "items": [
+  {
+   "titulo": "Inhabilitan 11 dragas que extraían oro ilegalmente en el río Nechí y estarían al servicio del Clan del Golfo",
+   "url": "https://rionoticias.co/inhabilitan-11-dragas-que-extraian-oro-ilegalmente-en-el-rio-nechi-y-estarian-al-servicio-del-clan-del-golfo/",
+   "fuente": "RÍO NOTICIAS",
+   "fecha": "2026-12-23T07:09:00.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
   {
    "titulo": "Inutilizaron cinco unidades de minería ilegal en Santa Fe de Antioquia; esto se sabe",
    "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBvM3dGSFUzN1QxUm02ZEpaZklmS081M215TTlPRGxuajZfNVpUNXdfWU1yTkxpb0hIVjd1NVZ0eWhHS2hrZXNxcTFNRGlVbVY5dEZwV1VwSDFNNnduU2ZpbDVBalRqRXpobGxmeE5BZEd2dEdi?oc=5&hl=es-419&gl=US&ceid=US:es-419",
@@ -16,6 +24,13 @@
    "fecha": "2026-12-22T21:23:01.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Mineros de Segovia y Remedios en Antioquia alertan por amenazas tras el asesinato de un trabajador",
+   "url": "https://www.lafm.com.co/orden-publico/amenazas-mineros-segovia-remedios-asesinato-trabajadores-421058",
+   "fuente": "La FM",
+   "fecha": "2026-12-22T17:55:00.000Z",
+   "imagen": "https://files.lafm.com.co/media/news-images/2026/02/27/004844/segovia-1200x675.jpg?w=1280"
   },
   {
    "titulo": "Minería ilegal en Antioquia: neutralizan 11 dragones vinculados al EGC",
@@ -1912,22 +1927,6 @@
    "titulo": "Seis tras las rejas por la minería ilegal que sacaba oro del río Nechí con dragas",
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOeGpoT3BfS1MyN2djM2RpVTFTeGx3TEZIRy1QNkhDOGtZYnZCR1ZPMFNNajNvWXIzamJKTlpMaVBfNGlYeS1BRkE1a2lnS2ZCbVVqTnl0OFlPUE42bDluLThsMnMyaEd3bGpJUDVocE9Rd1M2Q1lSdVJiWGNyNVlaUUZCWTFnZ25jaS1LN0xn?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Minuto30",
-   "fecha": "2026-10-30T07:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Desmantelan clan familiar dedicado a la minería ilegal de oro en Antioquia: así operaban",
-   "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQbTl3RkRQazVtb3g5eElyR09iQjVWbm5nWXZOOVI2ZXBXTS1GZzZiQWx1ZFlxOHdSaFFqYWhHMHpDZWZ5dllpMU1HaDBXX1BBcjlpRWFFX3NNcGR1ckMxWFhJdFdQeEdDV1BKRkJCNTM0RkJBa20yS1VlT3FiRlNBbkFQV3NrZ3hQclU3S0NCcVAtUl9JcTlnTWFkMlN4YTBiTGRfbG5OdlBuQlMtQTZIeWJCbDVYQ1NheXlzMkJENlZhcUpZTEE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Agencia de Periodismo Investigativo",
-   "fecha": "2026-10-30T07:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Judicializan a 8 presuntos integrantes de clan familiar por minería ilegal en Antioquia",
-   "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxNYVFzYnFJM1dDSGF2RlAydXJEX1dWSkZTTFdOc25iT2dyc3lhQjh5ckIyQXFteC1YQmNGLVE3Mlc1MXBIaHhHZG0xY1Q3ZmxtZS1lbDdRdzhiaVA2SzhZTU5qeFJYMUkzbWZSMFBvOG1LOGhLWHVkaTZrZHFvN0FrTk9EMktTU0UyR2pXcFRxLTc5dTVXYjM2bGVobWRCR1hwbUd0Y21rUXhWVzR6Z013RXZnSUFFaWV1Y2h4VzN4eWJvUklEdWdzUC1CNkNqVlpHdUHSAd8BQVVfeXFMTlRuVGFITmhjdHFhZk9rakpTS3pwVjc3Zy1sYmlmSVp3dzlrRkdLNEkyNDh0WVlkWE1ySTBNVUphSFhrd2xDZUZyZ2NNZHVIZFhrbGRKOU94Ym5MdkJyQ0FfSHF5QjQ0SG1jSnk0Znc1TWJIQW1Ld0FwU3RYTnU2QXFKbHNIS0dhOTRtcHgyZUFqUlZGRGViUFNneW5Iejc1dVpLb1VuR2ZOTjdXT3ZmVjg2S0pxdGFiSTJaMTlBVEh1UkdXd1BkLXpSdm1CcVJfZjYxNm5kM1NENlE2Y1dQZw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Blu Radio",
    "fecha": "2026-10-30T07:00:00.000Z",
    "imagen": "",
    "_intentado": true
