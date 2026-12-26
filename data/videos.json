@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-25T21:36:52.924Z",
+ "actualizado": "2026-12-26T01:46:47.368Z",
  "items": [
   {
    "publicado": "2026-12-24T21:32:14.688Z",
@@ -54,6 +54,15 @@
    "hace": "hace 18 h",
    "duracion": "0:34",
    "visto": "2026-12-22T07:02:04.277Z"
+  },
+  {
+   "publicado": "2026-12-22T01:46:33.407Z",
+   "id": "Q2xqc5cNqyg",
+   "titulo": "Megaoperativo contra la minería ilegal",
+   "canal": "Gs Noticias",
+   "hace": "hace 4 días",
+   "duracion": "1:39",
+   "visto": "2026-12-26T01:46:34.703Z"
   },
   {
    "publicado": "2026-12-22T01:20:31.498Z",
@@ -261,15 +270,6 @@
    "hace": "hace 6 días",
    "duracion": "4:48",
    "visto": "2026-12-21T07:54:23.913Z"
-  },
-  {
-   "publicado": "2026-12-15T02:15:56.913Z",
-   "id": "8GP-pw7cwoI",
-   "titulo": "#Nacional || Operativo contra minería ilegal deja 12 capturados en Amazonas",
-   "canal": "Canal CNC Córdoba",
-   "hace": "hace 3 días",
-   "duracion": "0:37",
-   "visto": "2026-12-18T02:16:01.012Z"
   }
  ]
 }
