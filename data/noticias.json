@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T10:44:13.386Z",
+ "actualizado": "2026-12-31T18:40:40.780Z",
  "items": [
   {
    "titulo": "Golpe a la minería ilegal en Antioquia: 109 capturados",
@@ -622,6 +622,14 @@
    "fuente": "Blu Radio",
    "fecha": "2026-12-18T11:23:00.000Z",
    "imagen": "https://caracoltv.brightspotcdn.com/dims4/default/ce82f7a/2147483647/strip/true/crop/1280x720+0+0/resize/1280x720!/format/webp/quality/75/?url=https%3A%2F%2Fcaracol-brightspot.s3.us-west-2.amazonaws.com%2F45%2F78%2Ff41c76634730baab11b83cb3cdbf%2Fmaquinaria-destruida-en-san-jose-de-la-montana.jpg"
+  },
+  {
+   "titulo": "Cinco soldados resultaron heridos por minas en Anorí, Antioquia | El Colombiano",
+   "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPNDBJYW9BMVpwZ3ZtV1FRMWtzRUVGQ3h1djI3WVAyQncyTnh0aEdtV3gxbU5hdkVNRW5FZzAwLW9KQ0NPYk5acU5IOHhwZEFsMlViemMxRFNERENfbHJ3YlR2ZHp2cExyRXF1VXNqdUVQSXJhSE1idUpMZ3pTb3hoYlA5a29kTUljZlJ0UXl6U05hQlJ2WVdsVGQ0UmJIR2xKV0E2QjU3TFJpU2fSAbABQVVfeXFMTVBMSnBjSkJNcmh2NlBjby1xa2hVMWNGdDJxTGZRNWsxeEM5RzNPZVZ4cGhqUlNaUmNUT1kzWS1SQ3dNeER6NDQza3p0ZldxazJ6ckl2MV9zR1BRUThGcmxLa2RvZjZSTWRDRjc1UnBVU3U5UDlDT2xqMFVfakVFOURiSUU0SXJUTDYzVlNuVEVma3JMQzYzWEhPY3RSRjgtMXlMRExseEZSYXZ3UzIzUXE?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "El Colombiano",
+   "fecha": "2026-12-18T08:00:00.000Z",
+   "imagen": "",
+   "_intentado": true
   },
   {
    "titulo": "¡Golpe a la minería ilegal! Dos capturados y una mina intervenida en Antioquia",
@@ -1912,14 +1920,6 @@
    "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBvV1owTHhlY1l2RWI1MnA3eEhBTzdtNW5BRkpKcG44dUxWdnBBYTZSUEp3d2ZqeTdGTWtrLUVaQlhIZVhxSnZZVnozSVBIWlZldWJmdVlQaWM2eHhoSWEycy1fRnpoVWNaZUhoaVNlTHRpaW1od3VqTEQtNA?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Chica Noticias",
    "fecha": "2026-11-18T12:10:17.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Golpe a la minería ilegal en Zaragoza: destruyen maquinaria del Clan del Golfo avaluada en más de $10.000 millones",
-   "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE9ONmd6S3ZSN3VWelNlNlZCWHBxMDRLRUc4SkhkcW9uLUowSW1xTi00MUJOM3RJNV96cVJ6ckQxZzhxYnM1MU1zbTYtbWxRWTJncjdvZQ?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Hora 13 Noticias",
-   "fecha": "2026-11-18T11:45:36.000Z",
    "imagen": "",
    "_intentado": true
   }
