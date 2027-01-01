@@ -1,5 +1,5 @@
 {
- "actualizado": "2026-12-31T23:55:19.474Z",
+ "actualizado": "2027-01-01T06:45:11.089Z",
  "items": [
   {
    "titulo": "Sebastián murió corneado por un toro en las corralejas de Caucasia",
@@ -8,6 +8,13 @@
    "fecha": "2026-12-31T20:38:46.000Z",
    "imagen": "",
    "_intentado": true
+  },
+  {
+   "titulo": "Mina donde ocurrió accidente en El Bagre es una explotación ilegal",
+   "url": "https://www.minuto30.com/video/desplome-en-mina-de-el-bagre-dej-tres-muertos-dos-heridos/59933/",
+   "fuente": "Minuto30",
+   "fecha": "2026-12-31T16:03:00.000Z",
+   "imagen": "https://i.ytimg.com/vi/bwGTmRynNjA/hqdefault.jpg"
   },
   {
    "titulo": "Golpe a la minería ilegal en Antioquia: 109 capturados",
@@ -1915,13 +1922,6 @@
    "fecha": "2026-11-18T21:55:23.000Z",
    "imagen": "",
    "_intentado": true
-  },
-  {
-   "titulo": "Ejército interviene tres unidades de minería ilegal en Oriente antioqueño",
-   "url": "https://www.elnuevosiglo.com.co/nacion/ejercito-interviene-tres-unidades-de-mineria-ilegal-en-oriente-antioqueno",
-   "fuente": "El Nuevo Siglo",
-   "fecha": "2026-11-18T16:01:00.000Z",
-   "imagen": "https://www.elnuevosiglo.com.co/sites/default/files/2026-11/Ej%C3%A9rcito%20interviene%20tres%20unidades%20de%20miner%C3%ADa%20ilegal%20en%20Oriente%20antioque%C3%B1o.png"
   }
  ]
 }
