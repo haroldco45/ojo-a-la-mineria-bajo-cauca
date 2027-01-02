@@ -1,6 +1,21 @@
 {
- "actualizado": "2027-01-01T22:14:10.784Z",
+ "actualizado": "2027-01-02T02:55:44.183Z",
  "items": [
+  {
+   "titulo": "Operación Dardo XXI: minería ilegal destruida en Norcasia y Caucasia",
+   "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxON0tFZWoweXgxRG50VXk2eEZFd0xObGpqc3EwaWhwR2FHYmctRkhqcXRhazdDbHpxU3dzZWZfS2xraTZWcXYzQk54cmRnVWRLYUYwWGRGVGhDUHh3cWtHZkpsaUR5UTJNenlyNnFGYkhNWEtTbFBXNnduM3BRTXRmUVRTdXJVaHhyTTM1SnJ2RTR5RXk4UlZ3SnM1d00?oc=5&hl=es-419&gl=US&ceid=US:es-419",
+   "fuente": "Minuto30",
+   "fecha": "2027-01-02T01:06:57.000Z",
+   "imagen": "",
+   "_intentado": true
+  },
+  {
+   "titulo": "Operación Dardo XXI contra el Clan del Golfo: destruida infraestructura de minería ilegal en Norcasia y en Caucasia, Antioquia",
+   "url": "https://www.minuto30.com/operacion-dardo-xxi-mineria-ilegal-norcasia-caucasia-antioquia/2467545/",
+   "fuente": "Minuto30",
+   "fecha": "2027-01-01T16:00:00.000Z",
+   "imagen": "https://www.minuto30.com/og/467545.jpg?v=c05b191c84"
+  },
   {
    "titulo": "Operativo en Antioquia frena minería ilegal y destruye maquinaria valuada en más de 80 millones de pesos",
    "url": "https://www.minuto30.com/video/operativo-en-antioquia-frena-mineria-ilegal-y-destruye-maquinaria-valuada-en-mas-de-80-millones-de-pesos/1648077/",
@@ -1903,22 +1918,6 @@
    "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOQ0RybXJTYXgyS21RRkotLUJRM1hsYVFjY0FDQkpmREcycWd0eXR1cGRPVmdZbmRKekZhWm1odzM5NUU4OUxXQWNYN1NJSElqaGkzMzhGdUhpdzM0d3lqX3dVdkdvMUhCNmd4cGVLeG5HQWFUaF9iX0hadnZ3UkhHMDMzTjgydWJtYlc0TGd3?oc=5&hl=es-419&gl=US&ceid=US:es-419",
    "fuente": "Minuto30",
    "fecha": "2026-11-19T15:58:30.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "Golpe a la minería ilegal en el Oriente antioqueño: Ejército Nacional interviene tres unidades de producción minera que generarían millonarios recursos",
-   "url": "https://news.google.com/rss/articles/CBMihAJBVV95cUxPNHZqMTBwcGxvclpuVWlPZ3FrVHVtRkNfSjRmekh5cnZiNU1tN2tTeFlwZnpoRmF2QlVsZ0Z6MzB6WVI5VHpQeG5wejdqZlg3RGpkdUdWZmNJc3lqUFBwQnVIdFE5aDM2WWltN2s0TEZnOTYzMnB1MXgyMk50a1FrbUZNSXVoOG1YQjJfMzdGUlJ0VDAzZ2U2TFV1Y2QyRm14OERnWG51aUd6Q3FrVFRyLUJienRNLUdGeUVERVV0SmhoM3RraUZXLVViZW1EQzNxT2FhWG1ZNlFHVDJLYnYtVUIxRkIza3BPVjFfUE9BUDNmb0FKaWZ2b2dUenpPS0FmaGFfdw?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "Ejército Nacional de Colombia",
-   "fecha": "2026-11-19T08:00:00.000Z",
-   "imagen": "",
-   "_intentado": true
-  },
-  {
-   "titulo": "U. de Antioquia no ofrece Ingeniería de Minas como dice diploma de representante Luz Estrada",
-   "url": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxOR1o2eHhEeHdzYURfM01BcVFLTkxaeUtaZUExX29NbkdWNXA4clhNVXh2cVl4LUJ5eDIxNWxORmZyeDJYbkNheS1yM0VvYS0zREdPLTh1alRwd3RYTTdfcXJuRlI0TVZCaGhyekVkdjd6M21vckR0Ums1cWNCY2hJdUlSZnVyZnUtNGdjbjNDVndCa3JRVU5SYVc1aXNFcEpHaXNEY3NfS2dudHFPZ0I4RzNfZy1qd1EyMGR5YnlRVW5PN0FPRXl5UlRtYXo2dmQ1SzlhVi1uRkHSAewBQVVfeXFMUEhpVm9mRW9PTEdTcWZHSWVjdFlYRk9TNHJzVnFOSWYzUmYzZWRwZnEtQTBuOVhQNVFLMF85bHMyWkg1WVdEcW04RmwxOXQtQjZHTk1aZmVESUhWd2plakV6T25KbE5BUnkxNW5fbGRuaVFxcWdEdUVVWHRqa3A3TTJ6NFFqY3laRXdzNlRpMGJaV2dpNDBxQ3lvQ2EwMlJtSzdBNmcyZ0RIU25uRHcwRDNRdzlxYVhKU0NBbFp6ZEhpVmMwT2MwaTF2TmowUVM3eWRMNTZNVzNlOEdnVjJtcFFKdDZEZWtWNkJXRzM?oc=5&hl=es-419&gl=US&ceid=US:es-419",
-   "fuente": "El Espectador",
-   "fecha": "2026-11-19T08:00:00.000Z",
    "imagen": "",
    "_intentado": true
   }
